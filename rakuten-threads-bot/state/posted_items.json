@@ -359,6 +359,11 @@
       "itemCode": "aroma-room:10001064",
       "date": "2026-11-29",
       "genre": "fashion"
+    },
+    {
+      "itemCode": "nacre-beaute:10000003",
+      "date": "2026-11-30",
+      "genre": "beauty"
     }
   ]
 }
