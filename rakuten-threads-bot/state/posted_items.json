@@ -359,6 +359,11 @@
       "itemCode": "aroma-room:10001064",
       "date": "2026-11-29",
       "genre": "fashion"
+    },
+    {
+      "itemCode": "arcobalenokids:10000002",
+      "date": "2026-11-30",
+      "genre": "kids"
     }
   ]
 }
