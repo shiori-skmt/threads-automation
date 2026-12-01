@@ -364,6 +364,11 @@
       "itemCode": "nacre-beaute:10000003",
       "date": "2026-11-30",
       "genre": "beauty"
+    },
+    {
+      "itemCode": "yuyanotemiyage:10000411",
+      "date": "2026-12-01",
+      "genre": "beauty"
     }
   ]
 }
