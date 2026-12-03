@@ -374,6 +374,11 @@
       "itemCode": "mikasa:10000766",
       "date": "2026-12-02",
       "genre": "fashion"
+    },
+    {
+      "itemCode": "skicl:10003706",
+      "date": "2026-12-03",
+      "genre": "fashion"
     }
   ]
 }
