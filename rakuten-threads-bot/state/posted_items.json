@@ -384,6 +384,11 @@
       "itemCode": "imokuniya:10000187",
       "date": "2026-12-04",
       "genre": "food"
+    },
+    {
+      "itemCode": "kobucha-fuji:10000210",
+      "date": "2026-12-05",
+      "genre": "food"
     }
   ]
 }
