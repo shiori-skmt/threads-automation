@@ -384,6 +384,11 @@
       "itemCode": "imokuniya:10000187",
       "date": "2026-12-04",
       "genre": "food"
+    },
+    {
+      "itemCode": "kodomo-bee:10043223",
+      "date": "2026-12-05",
+      "genre": "kids"
     }
   ]
 }
