@@ -404,6 +404,11 @@
       "itemCode": "alamode:10024540",
       "date": "2026-12-08",
       "genre": "kitchen"
+    },
+    {
+      "itemCode": "aooka:10000005",
+      "date": "2026-12-09",
+      "genre": "home"
     }
   ]
 }
