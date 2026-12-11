@@ -414,6 +414,11 @@
       "itemCode": "honeyoasis:10000062",
       "date": "2026-12-10",
       "genre": "food"
+    },
+    {
+      "itemCode": "shopmarna:10006028",
+      "date": "2026-12-11",
+      "genre": "kitchen"
     }
   ]
 }
