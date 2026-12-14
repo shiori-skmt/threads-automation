@@ -14,6 +14,7 @@
     {"date": "2026-12-09", "slot": "night", "type": "pr"},
     {"date": "2026-12-10", "slot": "night", "type": "pr"},
     {"date": "2026-12-11", "slot": "night", "type": "pr"},
-    {"date": "2026-12-13", "slot": "night", "type": "pr"}
+    {"date": "2026-12-13", "slot": "night", "type": "pr"},
+    {"date": "2026-12-14", "slot": "evening", "type": "pr"}
   ]
 }
