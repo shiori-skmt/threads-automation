@@ -59,7 +59,7 @@ def main():
             fp,st=find_file(bot,kind,date)
             if not fp:out.append(f'{name} {slot}: ドラフトなし(予定なし)');continue
             body,reply=body_of(kind,open(fp,encoding='utf-8').read())
-            head=body[:20]
+            head=body[:60]   # 5/0日は冒頭の固定行が全投稿で同じなので、20字だと別の枠の投稿と取り違える
             match=[x for x in posts if (x.get('text') or '').strip().startswith(head)]
             if match:
                 msg=f'{name} {slot}: 投稿済み'
