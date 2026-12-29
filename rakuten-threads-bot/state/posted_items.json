@@ -454,6 +454,11 @@
       "itemCode": "rakuten24-cosmetics:10034943",
       "date": "2026-12-28",
       "genre": "beauty"
+    },
+    {
+      "itemCode": "littletown:10000148",
+      "date": "2026-12-29",
+      "genre": "kids"
     }
   ]
 }
