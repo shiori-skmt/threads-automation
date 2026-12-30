@@ -459,6 +459,11 @@
       "itemCode": "littletown:10000148",
       "date": "2026-12-29",
       "genre": "kids"
+    },
+    {
+      "itemCode": "innershop828:10005152",
+      "date": "2026-12-30",
+      "genre": "fashion"
     }
   ]
 }
