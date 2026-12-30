@@ -459,6 +459,11 @@
       "itemCode": "littletown:10000148",
       "date": "2026-12-29",
       "genre": "kids"
+    },
+    {
+      "itemCode": "longlife-global:10000419",
+      "date": "2026-12-30",
+      "genre": "kitchen"
     }
   ]
 }
