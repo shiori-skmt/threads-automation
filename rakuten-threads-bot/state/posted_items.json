@@ -469,6 +469,11 @@
       "itemCode": "roserich:10007843",
       "date": "2026-12-31",
       "genre": "beauty"
+    },
+    {
+      "itemCode": "naturaluniz:10000011",
+      "date": "2027-01-01",
+      "genre": "food"
     }
   ]
 }
