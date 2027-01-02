@@ -474,6 +474,11 @@
       "itemCode": "naturaluniz:10000011",
       "date": "2027-01-01",
       "genre": "food"
+    },
+    {
+      "itemCode": "sime-fabric:10005654",
+      "date": "2027-01-02",
+      "genre": "kids"
     }
   ]
 }

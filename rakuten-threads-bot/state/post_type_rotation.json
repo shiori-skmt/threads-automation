@@ -2,16 +2,6 @@
   "target_pr_ratio": 0.4,
   "history": [
     {
-      "date": "2026-12-08",
-      "slot": "night",
-      "type": "pr"
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "night",
-      "type": "pr"
-    },
-    {
       "date": "2026-12-10",
       "slot": "night",
       "type": "pr"
@@ -74,6 +64,11 @@
     {
       "date": "2027-01-01",
       "slot": "night",
+      "type": "pr"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "noon",
       "type": "pr"
     }
   ]
