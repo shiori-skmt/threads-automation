@@ -474,6 +474,11 @@
       "itemCode": "naturaluniz:10000011",
       "date": "2027-01-01",
       "genre": "food"
+    },
+    {
+      "itemCode": "kaguzaku:10007895",
+      "date": "2027-01-02",
+      "genre": "kitchen"
     }
   ]
 }
